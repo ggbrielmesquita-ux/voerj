@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voo Exclusivo VIP — 35 min | VOE RJ Helicóptero Rio de Janeiro</title>
+  <meta name="description" content="Voo Romântico exclusivo para casais. Aeronave privativa, taças de espumante a bordo e 30 minutos sobrevoando o Rio ao pôr do sol. A partir de R$ 2.490 no PIX." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .romantic-badge {
+      position: fixed;
+      top: 7rem;
+      right: 2rem;
+      z-index: 50;
+      background: linear-gradient(135deg, #FF6B8A, #E0415E);
+      color: #fff;
+      padding: .5rem 1rem;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: .8125rem;
+      box-shadow: 0 0 30px rgba(255,107,138,0.4), 0 8px 24px rgba(0,0,0,0.4);
+      animation: glow-pulse 2.5s ease-in-out infinite;
+      display: none;
+    }
+    @media (min-width: 1024px) { .romantic-badge { display: flex; align-items: center; gap: .4rem; } }
+
+    .romantic-accent { color: #FF6B8A; }
+    .romantic-hero-title span { color: #FF6B8A; }
+  </style>
+</head>
+<body>
+
+<div class="romantic-badge">❤️ Aeronave Exclusiva para o Casal</div>
+
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="navbar-logo"><img src="logo.webp" alt="VOE RJ" /></a>
+  <ul class="navbar-nav">
+    <li><a href="index.html" class="nav-link">Início</a></li>
+    <li class="nav-dropdown">
+      <a href="flights.html" class="nav-link active">Nossos Voos <i class="fa-solid fa-chevron-down" style="font-size:.65rem;"></i></a>
+      <div class="nav-dropdown-menu">
+        <a href="flight-errejota.html" class="nav-dropdown-item">Voo #Errejota <span class="duration">35 min</span></a>
+        <a href="flight-rio-40-graus.html" class="nav-dropdown-item">Voo Rio 40 Graus <span class="duration">45 min</span></a>
+        <a href="flight-doors-off.html" class="nav-dropdown-item">Voo Doors OFF <span class="duration">35 min</span></a>
+        <a href="flight-cidade-maravilhosa.html" class="nav-dropdown-item">Voo Cidade Maravilhosa <span class="duration">60 min</span></a>
+        <a href="flight-exclusivo-vip.html" class="nav-dropdown-item">Voo Exclusivo VIP <span class="duration">35 min</span></a>
+      </div>
+    </li>
+    <li><a href="index.html#duvidas" class="nav-link">Dúvidas</a></li>
+    <li><a href="index.html#localizacao" class="nav-link">Localização</a></li>
+  </ul>
+  <div class="navbar-actions">
+    <a href="https://wa.me/5521999999999" target="_blank" class="btn btn-primary btn-sm"><i class="fa-brands fa-whatsapp"></i> Reservar</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" class="mobile-nav-link">Início</a>
+  <a href="flights.html" class="mobile-nav-link">Nossos Voos</a>
+  <a href="index.html#duvidas" class="mobile-nav-link">Dúvidas</a>
+  <a href="index.html#localizacao" class="mobile-nav-link">Localização</a>
+  <a href="https://wa.me/5521999999999" target="_blank" class="btn btn-primary btn-lg mobile-cta"><i class="fa-brands fa-whatsapp"></i> Reservar pelo WhatsApp</a>
+</div>
+
+<!-- HERO -->
+<div class="page-hero">
+  <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=80" alt="Voo Romântico - Por do sol sobre o Rio de Janeiro" loading="eager" />
+  <div class="page-hero-overlay" style="background:linear-gradient(to top, rgba(8,8,8,0.92) 0%, rgba(8,8,8,0.5) 50%, rgba(8,8,8,0.2) 100%);"></div>
+  <div class="page-hero-content">
+    <div class="container">
+      <div style="display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1rem;">
+        <span class="badge" style="background:linear-gradient(135deg,#FF6B8A,#E0415E);color:#fff;"><i class="fa-solid fa-heart"></i> ❤️ Exclusivo para Casais</span>
+        <span class="badge badge-glass">⭐ 5.0 · 184 avaliações</span>
+      </div>
+      <h1 class="page-title romantic-hero-title">Voo <span>Romântico</span></h1>
+      <p style="color:rgba(255,255,255,0.75);font-size:1.125rem;font-weight:300;max-width:560px;">Para Casais · Aeronave privativa, espumante a bordo e o Rio mais bonito que vocês já viram</p>
+    </div>
+  </div>
+</div>
+
+<!-- DETAIL -->
+<div class="flight-detail-layout">
+  <div class="container">
+    <div class="flight-detail-grid">
+      <div>
+        <div class="highlight-pills reveal">
+          <span class="highlight-pill" style="background:rgba(255,107,138,0.15);border-color:rgba(255,107,138,0.35);color:#FF6B8A;"><i class="fa-solid fa-heart"></i> Aeronave Privativa</span>
+          <span class="highlight-pill gold"><i class="fa-regular fa-clock"></i> 35 minutos</span>
+          <span class="highlight-pill"><i class="fa-solid fa-champagne-glasses"></i> Espumante a bordo</span>
+          <span class="highlight-pill"><i class="fa-solid fa-cross"></i> Cristo Redentor</span>
+          <span class="highlight-pill"><i class="fa-solid fa-mountain"></i> Pão de Açúcar</span>
+          <span class="highlight-pill"><i class="fa-solid fa-sun"></i> Pôr do Sol</span>
+        </div>
+
+        <div class="prose-section reveal">
+          <h3><i class="fa-solid fa-helicopter"></i> Sobre a Experiência</h3>
+          <p>O <strong>Voo Romântico</strong> é a experiência mais íntima e especial que a VOE RJ oferece. Desenhado exclusivamente para casais, este voo garante que vocês dois sejam os únicos passageiros — a aeronave é inteiramente de vocês, com toda a atenção do piloto dedicada a tornar cada momento inesquecível.</p>
+          <p>A bordo, duas taças de espumante gelado aguardam o momento mais especial do voo: quando a aeronave sobrevoa o Cristo Redentor ao entardecer, com o céu tingido de laranja e rosa sobre a Baía de Guanabara. É o cenário perfeito para um pedido de casamento, um aniversário de amor, uma declaração ou simplesmente para celebrar a cumplicidade de dois.</p>
+          <p>Este voo é escolhido por casais que querem criar uma memória que vai durar para sempre. Já recebemos pedidos de casamento, aniversários de bodas de ouro, surpresas inesquecíveis — e em todos os casos, a resposta foi a mesma: <em>"Foi o melhor momento da nossa vida."</em></p>
+        </div>
+
+        <!-- Especial para proposta -->
+        <div class="reveal" style="background:linear-gradient(135deg,rgba(255,107,138,0.1),rgba(224,65,94,0.04));border:1px solid rgba(255,107,138,0.22);border-radius:var(--radius-md);padding:1.5rem;margin-bottom:2rem;">
+          <div style="display:flex;gap:.875rem;align-items:flex-start;">
+            <div style="font-size:1.75rem;flex-shrink:0;">💍</div>
+            <div>
+              <div style="font-family:var(--font-heading);font-weight:800;color:var(--white);margin-bottom:.5rem;">Pedido de Casamento?</div>
+              <p style="font-size:.9rem;color:rgba(255,255,255,.7);line-height:1.7;margin:0;">Organizamos tudo para o momento mais especial da sua vida. Basta nos contar o plano pelo WhatsApp antes da reserva — cuidamos de cada detalhe para que o "sim" seja inesquecível no lugar mais bonito do mundo.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="prose-section reveal">
+          <h3><i class="fa-solid fa-route"></i> Itinerário da Rota</h3>
+          <div class="route-svg-container">
+            <svg viewBox="0 0 500 130" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <marker id="arrow-rom" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
+                  <path d="M0,0 L6,3 L0,6 Z" fill="#FF6B8A"/>
+                </marker>
+              </defs>
+              <path class="route-path" d="M 30,95 Q 80,60 140,75 Q 190,90 240,55 Q 290,25 350,45 Q 400,60 460,30" marker-end="url(#arrow-rom)" style="stroke:#FF6B8A;"/>
+              <circle cx="30"  cy="95" r="5" fill="#FF6B8A"/>
+              <circle cx="140" cy="75" r="4" fill="rgba(255,107,138,0.7)"/>
+              <circle cx="240" cy="55" r="4" fill="rgba(255,107,138,0.7)"/>
+              <circle cx="350" cy="45" r="4" fill="rgba(255,107,138,0.7)"/>
+              <circle cx="460" cy="30" r="5" fill="#FF6B8A"/>
+              <text x="30"  y="112" fill="rgba(255,255,255,0.6)" font-size="7" text-anchor="middle" font-family="JetBrains Mono,monospace">Heliponto</text>
+              <text x="140" y="92"  fill="rgba(255,255,255,0.6)" font-size="7" text-anchor="middle" font-family="JetBrains Mono,monospace">Lagoa</text>
+              <text x="240" y="72"  fill="rgba(255,255,255,0.6)" font-size="7" text-anchor="middle" font-family="JetBrains Mono,monospace">Praias</text>
+              <text x="350" y="62"  fill="rgba(255,255,255,0.6)" font-size="7" text-anchor="middle" font-family="JetBrains Mono,monospace">Cristo</text>
+              <text x="460" y="47"  fill="rgba(255,255,255,0.6)" font-size="7" text-anchor="middle" font-family="JetBrains Mono,monospace">Retorno</text>
+            </svg>
+          </div>
+          <div class="route-timeline">
+            <div class="route-stop">
+              <div class="route-stop-name">Recepção Especial — Heliponto Recreio</div>
+              <div class="route-stop-desc">Chegada com atendimento personalizado. Briefing privativo, entrega das taças e preparação para decolar ao pôr do sol.</div>
+            </div>
+            <div class="route-stop">
+              <div class="route-stop-name">Lagoa Rodrigo de Freitas</div>
+              <div class="route-stop-desc">Subida dramática sobre a Lagoa, com os morros ao redor e o coração da Zona Sul se abrindo abaixo de vocês.</div>
+            </div>
+            <div class="route-stop">
+              <div class="route-stop-name">Praias da Zona Sul — Ipanema e Copacabana</div>
+              <div class="route-stop-desc">As praias mais famosas do mundo, ao entardecer, só para vocês dois. Brinde com o espumante aqui — o enquadramento é perfeito.</div>
+            </div>
+            <div class="route-stop">
+              <div class="route-stop-name">Cristo Redentor — O Momento</div>
+              <div class="route-stop-desc">O ponto mais emocionante do voo. O Cristo de braços abertos, o Rio inteiro a seus pés e o céu pintado de cores impossíveis.</div>
+            </div>
+            <div class="route-stop">
+              <div class="route-stop-name">Retorno ao Heliponto</div>
+              <div class="route-stop-desc">Pouso suave. Aquele sorriso cumplice que só dois sabem o que significa. Uma memória para toda a vida.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- O que está incluso -->
+        <div class="reveal" style="background:linear-gradient(135deg,rgba(255,107,138,0.07),rgba(8,8,8,0));border:1px solid rgba(255,107,138,0.15);border-radius:var(--radius-md);padding:1.75rem;margin-bottom:2rem;">
+          <div style="font-family:var(--font-heading);font-weight:800;color:var(--white);font-size:1rem;margin-bottom:1.25rem;display:flex;align-items:center;gap:.625rem;">
+            <i class="fa-solid fa-heart" style="color:#FF6B8A;"></i> Incluso no Voo Romântico
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:.875rem 2rem;">
+            <div style="display:flex;align-items:center;gap:.625rem;font-size:.9rem;color:rgba(255,255,255,.8);">
+              <i class="fa-solid fa-check" style="color:#FF6B8A;font-size:.75rem;"></i> Aeronave exclusiva para o casal
+            </div>
+            <div style="display:flex;align-items:center;gap:.625rem;font-size:.9rem;color:rgba(255,255,255,.8);">
+              <i class="fa-solid fa-check" style="color:#FF6B8A;font-size:.75rem;"></i> 2 taças de espumante a bordo
+            </div>
+            <div style="display:flex;align-items:center;gap:.625rem;font-size:.9rem;color:rgba(255,255,255,.8);">
+              <i class="fa-solid fa-check" style="color:#FF6B8A;font-size:.75rem;"></i> Fones antirruído premium
+            </div>
+            <div style="display:flex;align-items:center;gap:.625rem;font-size:.9rem;color:rgba(255,255,255,.8);">
+              <i class="fa-solid fa-check" style="color:#FF6B8A;font-size:.75rem;"></i> Rota Clássica completa
+            </div>
+            <div style="display:flex;align-items:center;gap:.625rem;font-size:.9rem;color:rgba(255,255,255,.8);">
+              <i class="fa-solid fa-check" style="color:#FF6B8A;font-size:.75rem;"></i> Horário ao pôr do sol*
+            </div>
+            <div style="display:flex;align-items:center;gap:.625rem;font-size:.9rem;color:rgba(255,255,255,.8);">
+              <i class="fa-solid fa-check" style="color:#FF6B8A;font-size:.75rem;"></i> Certificado do voo
+            </div>
+          </div>
+          <p style="font-size:.75rem;color:rgba(255,255,255,.4);margin-top:1rem;">* Sujeito a disponibilidade e condições meteorológicas. Recomendamos agendar o voo para ~1h antes do pôr do sol.</p>
+        </div>
+
+        <div class="prose-section reveal">
+          <h3><i class="fa-solid fa-images"></i> Galeria de Fotos</h3>
+          <div class="photo-gallery">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Pôr do sol sobre o Rio de Janeiro" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c71e?w=400&q=75" alt="Cristo Redentor ao entardecer" loading="lazy" />
+            <img src="https://images.unsplash.com/photo-1544989164-31e7e08c1793?w=400&q=75" alt="Pão de Açúcar ao pôr do sol" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="rules-box">
+            <h4><i class="fa-solid fa-shield-halved" style="color:var(--primary);margin-right:.5rem;"></i> Detalhes e Regras do Voo</h4>
+            <div class="rule-item"><i class="fa-solid fa-check"></i><span>Exclusivo para 2 passageiros (o casal)</span></div>
+            <div class="rule-item"><i class="fa-solid fa-check"></i><span>Fones antirruído premium inclusos</span></div>
+            <div class="rule-item"><i class="fa-solid fa-check"></i><span>Taças de espumante incluídas na reserva</span></div>
+            <div class="rule-item"><i class="fa-solid fa-check"></i><span>Câmeras e celulares permitidos</span></div>
+            <div class="rule-item"><i class="fa-solid fa-check"></i><span>Cancelamento gratuito até 48h antes</span></div>
+            <div class="rule-item"><i class="fa-solid fa-check"></i><span>Remarcação gratuita em caso de chuva</span></div>
+            <div class="rule-item"><i class="fa-solid fa-check"></i><span>Coordenamos pedidos de casamento — fale conosco</span></div>
+            <div class="rule-item"><i class="fa-solid fa-xmark" style="color:#ff4466;"></i><span>Não é possível adicionar mais passageiros neste voo</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div>
+        <div class="booking-card reveal" style="border-color:rgba(255,107,138,0.5);box-shadow:0 0 0 2px rgba(255,107,138,0.3), 0 0 40px rgba(255,107,138,0.15), 0 8px 32px rgba(0,0,0,0.45);">
+          <div style="text-align:center;background:linear-gradient(135deg,#FF6B8A,#E0415E);border-radius:var(--radius-md);padding:.5rem;margin-bottom:1rem;font-family:var(--font-heading);font-weight:800;font-size:.8125rem;color:#fff;">❤️ EXCLUSIVO PARA CASAIS</div>
+          <div class="booking-price-label">A partir de</div>
+          <div class="booking-price-amount" data-base-price="2499" style="color:#FF6B8A;">R$ 2.490</div>
+          <div class="booking-price-note">pelo casal · no PIX <span style="text-decoration:line-through;color:rgba(0,0,0,.35);margin-left:.25rem;">R$ 2.800</span></div>
+          <div class="booking-divider"></div>
+          <div class="booking-form-group">
+            <label for="dateInput"><i class="fa-regular fa-calendar" style="color:var(--primary);margin-right:.35rem;"></i> Data do Voo</label>
+            <input type="date" id="dateInput" class="booking-input" />
+          </div>
+          <div style="background:rgba(255,107,138,0.06);border:1px solid rgba(255,107,138,0.15);border-radius:var(--radius-md);padding:1rem;margin-bottom:1.25rem;font-size:.875rem;color:rgba(0,0,0,.65);">
+            <i class="fa-solid fa-heart" style="color:#FF6B8A;margin-right:.4rem;"></i>
+            Este voo é para <strong>2 passageiros</strong> (o casal). Aeronave exclusiva. Valor total pelo par.
+          </div>
+          <div class="booking-summary">
+            <div class="booking-summary-row"><span>Total no PIX</span><span style="color:#FF6B8A;font-weight:700;">R$ 2.490</span></div>
+            <div class="booking-summary-row"><span>Total no Cartão (+10%)</span><span>R$ 2.739,00</span></div>
+          </div>
+          <div class="booking-badge-row"><i class="fa-solid fa-circle-check"></i> Cancelamento grátis até 48h antes</div>
+          <div class="booking-badge-row" style="color:#FF6B8A;"><i class="fa-solid fa-champagne-glasses"></i> Espumante incluso a bordo</div>
+          <a href="https://wa.me/5521999999999?text=Olá!%20Quero%20reservar%20o%20Voo%20Exclusivo%20VIP%20(35%20min)%20para%20Casais" target="_blank" class="btn w-full btn-lg" style="margin-top:1rem;background:linear-gradient(135deg,#FF6B8A,#E0415E);color:#fff;border:none;animation:glow-pulse 2.5s ease-in-out infinite;">
+            <i class="fa-brands fa-whatsapp"></i> Reservar — Voo Romântico
+          </a>
+          <p style="text-align:center;font-size:.75rem;color:rgba(0,0,0,.4);margin-top:.75rem;">Resposta em até 5 minutos · 07h às 18h</p>
+        </div>
+
+        <!-- Depoimento especial -->
+        <div style="margin-top:2rem;background:var(--dark-surface);border-radius:var(--radius-md);padding:1.5rem;border:1px solid rgba(255,107,138,0.15);">
+          <div style="font-size:1.25rem;color:#FF6B8A;margin-bottom:.75rem;">❤️</div>
+          <p style="font-family:var(--font-display);font-style:italic;color:var(--white);font-size:1rem;line-height:1.6;margin-bottom:.875rem;">"Pedi ela em casamento no exato momento em que sobrevoamos o Cristo. Ela disse sim e chorou. Eu também. Foi o dia mais bonito da minha vida."</p>
+          <div style="font-family:var(--font-heading);font-weight:600;font-size:.8125rem;color:rgba(255,255,255,.6);">🇧🇷 Rafael & Camila · Aniversário de 2 anos</div>
+        </div>
+
+        <div style="margin-top:1.25rem;background:var(--dark-surface);border-radius:var(--radius-md);padding:1.5rem;border:1px solid rgba(255,255,255,.07);">
+          <p style="font-family:var(--font-heading);font-weight:700;color:var(--white);font-size:.875rem;margin-bottom:1rem;letter-spacing:.05em;text-transform:uppercase;">Outros Roteiros</p>
+          <a href="flight-rio-40-graus.html" style="display:flex;align-items:center;gap:.75rem;padding:.625rem 0;border-bottom:1px solid rgba(255,255,255,0.05);color:rgba(255,255,255,.7);font-size:.875rem;transition:color .2s;font-family:var(--font-heading);font-weight:600;">
+            Voo Rio 40 Graus — 45 min <span style="margin-left:auto;color:var(--primary);font-family:var(--font-mono);">R$ 1.599</span>
+          </a>
+          <a href="flight-cidade-maravilhosa.html" style="display:flex;align-items:center;gap:.75rem;padding:.625rem 0;border-bottom:1px solid rgba(255,255,255,0.05);color:rgba(255,255,255,.7);font-size:.875rem;transition:color .2s;font-family:var(--font-heading);font-weight:600;">
+            Cidade Maravilhosa — 60 min <span style="margin-left:auto;color:var(--primary);font-family:var(--font-mono);">R$ 1.999</span>
+          </a>
+          <a href="flight-exclusivo-vip.html" style="display:flex;align-items:center;gap:.75rem;padding:.625rem 0;color:rgba(255,255,255,.7);font-size:.875rem;transition:color .2s;font-family:var(--font-heading);font-weight:600;">
+            Voo Exclusivo VIP <span style="margin-left:auto;color:var(--primary);font-family:var(--font-mono);">R$ 2.499</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo.webp" alt="VOE RJ" class="footer-logo" />
+        <p class="footer-tagline">A experiência de sobrevoar o Rio de Janeiro de helicóptero que vai ficar para sempre na sua memória.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-tripadvisor"></i></a>
+          <a href="https://wa.me/5521999999999" target="_blank" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Roteiros</div>
+        <div class="footer-links">
+<a href="flight-errejota.html" class="footer-link">Voo #Errejota — 35 min</a>
+          <a href="flight-rio-40-graus.html" class="footer-link">Voo Rio 40 Graus — 45 min</a>
+          <a href="flight-doors-off.html" class="footer-link">Voo Doors OFF — 35 min</a>
+          <a href="flight-cidade-maravilhosa.html" class="footer-link">Voo Cidade Maravilhosa — 60 min</a>
+          <a href="flight-exclusivo-vip.html" class="footer-link">Voo Exclusivo VIP</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navegação</div>
+        <div class="footer-links">
+          <a href="index.html" class="footer-link">Início</a>
+          <a href="flights.html" class="footer-link">Todos os Voos</a>
+          <a href="index.html#duvidas" class="footer-link">Dúvidas</a>
+          <a href="index.html#localizacao" class="footer-link">Localização</a>
+          <a href="https://wa.me/5521999999999" target="_blank" class="footer-link"><i class="fa-brands fa-whatsapp" style="color:#25D366;"></i> Fale Conosco</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 VOE RJ. Todos os direitos reservados. ANAC certificado.</p>
+      <div class="footer-status"><div class="status-dot"></div><span class="font-mono">SISTEMA_ONLINE · HELIPORTO_RECREIO</span></div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/5521999999999" target="_blank" class="whatsapp-float"><i class="fa-brands fa-whatsapp"></i></a>
+<script src="main.js" defer></script>
+</body>
+</html>

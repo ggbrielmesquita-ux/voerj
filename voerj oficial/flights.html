@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todos os Roteiros — VOE RJ | Passeios de Helicóptero no Rio de Janeiro</title>
+  <meta name="description" content="Escolha entre 6 roteiros exclusivos de helicóptero no Rio de Janeiro. Do voo expresso de 15 minutos à experiência VIP de 60 minutos sobre a Cidade Maravilhosa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="navbar-logo">
+    <img src="logo.webp" alt="VOE RJ" />
+  </a>
+  <ul class="navbar-nav">
+    <li><a href="index.html" class="nav-link">Início</a></li>
+    <li class="nav-dropdown">
+      <a href="flights.html" class="nav-link active">Nossos Voos <i class="fa-solid fa-chevron-down" style="font-size:.65rem;"></i></a>
+      <div class="nav-dropdown-menu">
+        <a href="flight-errejota.html" class="nav-dropdown-item">Voo #Errejota <span class="duration">35 min</span></a>
+        <a href="flight-rio-40-graus.html" class="nav-dropdown-item">Voo Rio 40 Graus <span class="duration">45 min</span></a>
+        <a href="flight-doors-off.html" class="nav-dropdown-item">Voo Doors OFF <span class="duration">35 min</span></a>
+        <a href="flight-cidade-maravilhosa.html" class="nav-dropdown-item">Voo Cidade Maravilhosa <span class="duration">60 min</span></a>
+        <a href="flight-exclusivo-vip.html" class="nav-dropdown-item">Voo Exclusivo VIP <span class="duration">35 min</span></a>
+      </div>
+    </li>
+    <li><a href="index.html#avaliacoes" class="nav-link">Avaliações</a></li>
+    <li><a href="index.html#duvidas" class="nav-link">Dúvidas</a></li>
+    <li><a href="index.html#localizacao" class="nav-link">Localização</a></li>
+  </ul>
+  <div class="navbar-actions">
+    <a href="https://wa.me/5521999999999" target="_blank" class="btn btn-primary btn-sm">
+      <i class="fa-brands fa-whatsapp"></i> Reservar
+    </a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" class="mobile-nav-link">Início</a>
+  <a href="flights.html" class="mobile-nav-link">Nossos Voos</a>
+  <a href="index.html#avaliacoes" class="mobile-nav-link">Avaliações</a>
+  <a href="index.html#localizacao" class="mobile-nav-link">Localização</a>
+  <a href="https://wa.me/5521999999999" target="_blank" class="btn btn-primary btn-lg mobile-cta">
+    <i class="fa-brands fa-whatsapp"></i> Reservar pelo WhatsApp
+  </a>
+</div>
+
+<!-- HERO -->
+<div class="flights-page-hero">
+  <img src="img2.jpg" alt="Vista aérea do Rio de Janeiro - VOE RJ" loading="eager" />
+  <div class="flights-page-hero-overlay"></div>
+  <div class="flights-page-hero-content">
+    <div class="container" style="text-align:center;">
+      <div class="hero-badge" style="display:inline-flex;">
+        <i class="fa-solid fa-helicopter"></i> 6 Roteiros Exclusivos · Rio de Janeiro
+      </div>
+      <h1 style="font-size:clamp(2.5rem,7vw,5rem);font-family:'Playfair Display',serif;font-style:italic;color:var(--white);margin-top:1rem;line-height:1.1;">
+        Nossos <span style="color:var(--primary);">Roteiros</span>
+      </h1>
+      <p style="color:rgba(255,255,255,0.75);font-size:1.0625rem;max-width:520px;margin-inline:auto;margin-top:1rem;font-weight:300;">
+        Do voo expresso à experiência VIP, cada roteiro é uma janela única para o Rio mais bonito que você já viu.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- FLIGHTS LISTING -->
+<section style="background:var(--cream);padding-block:5rem;">
+  <div class="container">
+    <!-- Filters -->
+    <div class="filter-pills">
+      <button class="filter-pill active" data-filter="todos">Todos os Roteiros</button>
+      <button class="filter-pill" data-filter="rapido">Voos Rápidos</button>
+      <button class="filter-pill" data-filter="premium">Premium</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="flights-grid" id="flightsGrid">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- WHY VOE RJ -->
+<section style="background:var(--dark);padding-block:5rem;">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="eyebrow"><i class="fa-solid fa-shield-halved"></i> Por que escolher a VOE RJ?</div>
+      <h2>Segurança e <em>Excelência</em> em cada voo</h2>
+      <p>Mais de 15.000 voos realizados com zero incidentes. Nossa frota é moderna, nossos pilotos são certificados e nossa missão é sua emoção.</p>
+    </div>
+    <div class="grid-3" style="gap:2rem;">
+      <div class="card" style="padding:2rem;text-align:center;" class="reveal">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">🛡️</div>
+        <h3 style="font-family:var(--font-heading);font-weight:800;margin-bottom:0.75rem;color:var(--white);">100% Segurança</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7;">Pilotos certificados pela ANAC com centenas de horas de voo. Aeronaves em manutenção rigorosa e constante.</p>
+      </div>
+      <div class="card" style="padding:2rem;text-align:center;" class="reveal reveal-delay-1">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">⭐</div>
+        <h3 style="font-family:var(--font-heading);font-weight:800;margin-bottom:0.75rem;color:var(--white);">Nota 4.9 no Google</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7;">Mais de 3.000 avaliações 5 estrelas. Nosso atendimento começa no primeiro contato e vai além do voo.</p>
+      </div>
+      <div class="card" style="padding:2rem;text-align:center;" class="reveal reveal-delay-2">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">🎯</div>
+        <h3 style="font-family:var(--font-heading);font-weight:800;margin-bottom:0.75rem;color:var(--white);">Atendimento Personalizado</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7;">Cada grupo é único. Nossa equipe adapta a experiência para garantir que cada segundo seja inesquecível.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo.webp" alt="VOE RJ" class="footer-logo" />
+        <p class="footer-tagline">A experiência de sobrevoar o Rio de Janeiro de helicóptero que vai ficar para sempre na sua memória.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-tripadvisor"></i></a>
+          <a href="https://wa.me/5521999999999" target="_blank" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Roteiros</div>
+        <div class="footer-links">
+<a href="flight-errejota.html" class="footer-link">Voo #Errejota — 35 min</a>
+          <a href="flight-rio-40-graus.html" class="footer-link">Voo Rio 40 Graus — 45 min</a>
+          <a href="flight-doors-off.html" class="footer-link">Voo Doors OFF — 35 min</a>
+          <a href="flight-cidade-maravilhosa.html" class="footer-link">Voo Cidade Maravilhosa — 60 min</a>
+          <a href="flight-exclusivo-vip.html" class="footer-link">Voo Exclusivo VIP</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navegação</div>
+        <div class="footer-links">
+          <a href="index.html" class="footer-link">Início</a>
+          <a href="flights.html" class="footer-link">Todos os Voos</a>
+          <a href="index.html#duvidas" class="footer-link">Dúvidas</a>
+          <a href="index.html#localizacao" class="footer-link">Localização</a>
+          <a href="https://wa.me/5521999999999" target="_blank" class="footer-link"><i class="fa-brands fa-whatsapp" style="color:#25D366;"></i> Fale Conosco</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 VOE RJ. Todos os direitos reservados.</p>
+      <div class="footer-status">
+        <div class="status-dot"></div>
+        <span class="font-mono">SISTEMA_ONLINE · HELIPORTO_RECREIO</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/5521999999999" target="_blank" class="whatsapp-float"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>

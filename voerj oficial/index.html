@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOE RJ — Passeios de Helicóptero no Rio de Janeiro | +15.000 Voos Realizados</title>
+  <meta name="description" content="Viva a experiência mais inesquecível do Rio de Janeiro sobrevoando o Cristo Redentor, Pão de Açúcar e Copacabana de helicóptero. 5 roteiros exclusivos a partir de R$ 550." />
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Flag Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Google Translate -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'en,es,pt',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+</head>
+<body>
+
+<!-- Scroll progress bar -->
+<div id="scroll-progress"></div>
+
+<!-- Custom cursor -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- Google Translate hidden element -->
+<div id="google_translate_element" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;"></div>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="navbar-logo">
+    <img src="logo.webp" alt="VOE RJ - Passeios de Helicóptero no Rio de Janeiro" />
+  </a>
+
+  <ul class="navbar-nav">
+    <li><a href="#inicio" class="nav-link active">Início</a></li>
+    <li class="nav-dropdown">
+      <a href="flights.html" class="nav-link">Nossos Voos <i class="fa-solid fa-chevron-down" style="font-size:.65rem;margin-left:.2rem;"></i></a>
+      <div class="nav-dropdown-menu">
+        <a href="flight-errejota.html" class="nav-dropdown-item">Voo #Errejota <span class="duration">35 min</span></a>
+        <a href="flight-rio-40-graus.html" class="nav-dropdown-item">Voo Rio 40 Graus <span class="duration">45 min</span></a>
+        <a href="flight-doors-off.html" class="nav-dropdown-item">Voo Doors OFF <span class="duration">35 min</span></a>
+        <a href="flight-cidade-maravilhosa.html" class="nav-dropdown-item">Voo Cidade Maravilhosa <span class="duration">60 min</span></a>
+        <a href="flight-exclusivo-vip.html" class="nav-dropdown-item">Voo Exclusivo VIP <span class="duration">35 min</span></a>
+      </div>
+    </li>
+    <li><a href="#experiencia" class="nav-link">Experiência</a></li>
+    <li><a href="#avaliacoes" class="nav-link">Avaliações</a></li>
+    <li><a href="#duvidas" class="nav-link">Dúvidas</a></li>
+    <li><a href="#localizacao" class="nav-link">Localização</a></li>
+  </ul>
+
+  <div class="navbar-actions">
+    <div class="lang-switcher">
+      <button class="lang-btn active" onclick="switchLang('pt')" data-tooltip="Brasil">
+        <span class="fi fi-br"></span>
+      </button>
+      <button class="lang-btn" onclick="switchLang('en')" data-tooltip="Estados Unidos">
+        <span class="fi fi-us"></span>
+      </button>
+      <button class="lang-btn" onclick="switchLang('es')" data-tooltip="Espanha">
+        <span class="fi fi-es"></span>
+      </button>
+    </div>
+    <a href="https://wa.me/5521999999999" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+      <i class="fa-brands fa-whatsapp"></i> Reservar
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#inicio" class="mobile-nav-link" onclick="closeMobileMenu()">Início</a>
+  <a href="flights.html" class="mobile-nav-link">Nossos Voos</a>
+  <a href="#experiencia" class="mobile-nav-link" onclick="closeMobileMenu()">Experiência</a>
+  <a href="#avaliacoes" class="mobile-nav-link" onclick="closeMobileMenu()">Avaliações</a>
+  <a href="#duvidas" class="mobile-nav-link" onclick="closeMobileMenu()">Dúvidas</a>
+  <a href="#localizacao" class="mobile-nav-link" onclick="closeMobileMenu()">Localização</a>
+  <a href="https://wa.me/5521999999999" target="_blank" class="btn btn-primary btn-lg mobile-cta">
+    <i class="fa-brands fa-whatsapp"></i> Reservar pelo WhatsApp
+  </a>
+</div>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="inicio">
+  <!-- Slides -->
+  <div class="hero-slide active" id="slide-0">
+    <img src="img1.jpeg" alt="Vista aérea do Cristo Redentor - VOE RJ" loading="eager" />
+    <div class="hero-overlay"></div>
+    <div class="hero-overlay-side"></div>
+  </div>
+  <div class="hero-slide" id="slide-1">
+    <img src="img2.jpg" alt="Vista aérea Pão de Açúcar e Copacabana - VOE RJ" loading="lazy" />
+    <div class="hero-overlay"></div>
+    <div class="hero-overlay-side"></div>
+  </div>
+  <div class="hero-slide" id="slide-2">
+    <img src="img3.jpeg" alt="Pão de Açúcar ao pôr do sol - VOE RJ" loading="lazy" />
+    <div class="hero-overlay"></div>
+    <div class="hero-overlay-side"></div>
+  </div>
+
+  <!-- Sparkles -->
+  <div class="hero-sparkles" id="sparkles"></div>
+
+  <!-- Animated Helicopter SVG -->
+  <div class="hero-helicopter">
+    <svg width="200" height="120" viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Body -->
+      <ellipse cx="100" cy="75" rx="45" ry="22" fill="rgba(255,215,0,0.15)" stroke="rgba(255,215,0,0.6)" stroke-width="1.5"/>
+      <!-- Cabin -->
+      <ellipse cx="90" cy="65" rx="25" ry="18" fill="rgba(255,215,0,0.12)" stroke="rgba(255,215,0,0.5)" stroke-width="1.5"/>
+      <!-- Window -->
+      <ellipse cx="85" cy="63" rx="10" ry="9" fill="rgba(255,215,0,0.08)" stroke="rgba(255,215,0,0.4)" stroke-width="1"/>
+      <!-- Tail -->
+      <line x1="140" y1="75" x2="175" y2="65" stroke="rgba(255,215,0,0.5)" stroke-width="2" stroke-linecap="round"/>
+      <!-- Tail rotor -->
+      <g transform="translate(175,65)" style="transform-origin:0 0;">
+        <line x1="0" y1="-10" x2="0" y2="10" stroke="rgba(255,215,0,0.7)" stroke-width="1.5" stroke-linecap="round" class="tail-rotor" style="transform-origin:0 0; animation:spin 0.3s linear infinite;"/>
+        <line x1="-10" y1="0" x2="10" y2="0" stroke="rgba(255,215,0,0.7)" stroke-width="1.5" stroke-linecap="round" class="tail-rotor" style="transform-origin:0 0; animation:spin 0.3s linear infinite;"/>
+      </g>
+      <!-- Skids -->
+      <line x1="65" y1="95" x2="125" y2="95" stroke="rgba(255,215,0,0.5)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="80" y1="95" x2="80" y2="86" stroke="rgba(255,215,0,0.4)" stroke-width="1.5"/>
+      <line x1="110" y1="95" x2="110" y2="86" stroke="rgba(255,215,0,0.4)" stroke-width="1.5"/>
+      <!-- Main Rotor (animated) -->
+      <g transform="translate(95,52)" id="mainRotor">
+        <line x1="-55" y1="0" x2="55" y2="0" stroke="rgba(255,215,0,0.8)" stroke-width="2.5" stroke-linecap="round" style="transform-origin:0 0; animation:spin 0.4s linear infinite;"/>
+        <line x1="0" y1="-12" x2="0" y2="12" stroke="rgba(255,215,0,0.8)" stroke-width="2.5" stroke-linecap="round" style="transform-origin:0 0; animation:spin 0.4s linear infinite;"/>
+      </g>
+      <!-- Rotor hub -->
+      <circle cx="95" cy="52" r="4" fill="rgba(255,215,0,0.7)"/>
+    </svg>
+  </div>
+
+  <!-- Hero Content -->
+  <div class="hero-content container">
+    <!-- Slide 1 Content -->
+    <div class="hero-slide-content" id="hero-content-0">
+      <div class="hero-badge">⭐ Mais de 15.000 voos &nbsp;·&nbsp; Nota 4.9 no Google ⭐</div>
+      <h1 class="hero-title">
+        O Melhor<br/>
+        Passeio de<br/>
+        <em>Helicóptero</em><br/>
+        do Rio
+      </h1>
+      <p class="hero-subtitle">Sobrevoe Cristo Redentor, P&atilde;o de A&ccedil;&uacute;car e Copacabana com atendimento reservado, aeronaves certificadas e uma vista que transforma a viagem em mem&oacute;ria.</p>
+      <div class="hero-ctas">
+        <a href="flights.html" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-helicopter"></i> Ver Roteiros
+        </a>
+        <a href="#experiencia" class="btn btn-outline btn-lg">
+          <i class="fa-solid fa-play"></i> Assistir Trailer
+        </a>
+      </div>
+    </div>
+    <!-- Slide 2 Content -->
+    <div class="hero-slide-content" id="hero-content-1" style="display:none;">
+      <div class="hero-badge">🛡️ Pilotos Altamente Qualificados &nbsp;·&nbsp; Certificados ANAC</div>
+      <h1 class="hero-title">
+        Crie Memórias<br/>
+        <em>Inesquecíveis</em><br/>
+        no Rio
+      </h1>
+      <p class="hero-subtitle">Uma experi&ecirc;ncia leve, segura e exclusiva para viver o Rio de Janeiro pelo &acirc;ngulo mais desejado da cidade.</p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/5521999999999" target="_blank" class="btn btn-primary btn-lg">
+          <i class="fa-brands fa-whatsapp"></i> Reservar Agora
+        </a>
+        <a href="flights.html" class="btn btn-outline btn-lg">
+          <i class="fa-solid fa-route"></i> Ver Roteiros
+        </a>
+      </div>
+    </div>
+    <!-- Slide 3 Content -->
+    <div class="hero-slide-content" id="hero-content-2" style="display:none;">
+      <div class="hero-badge">💎 Excelência no Atendimento &nbsp;·&nbsp; 100% Segurança</div>
+      <h1 class="hero-title">
+        Conforto e<br/>
+        <em>Exclusividade</em><br/>
+        Garantidos
+      </h1>
+      <p class="hero-subtitle">Roteiros premium para casais, fam&iacute;lias e viajantes que querem transformar o passeio no ponto alto da viagem.</p>
+      <div class="hero-ctas">
+        <a href="flights.html" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-star"></i> Escolher Roteiro
+        </a>
+        <a href="#avaliacoes" class="btn btn-outline btn-lg">
+          <i class="fa-solid fa-comment-dots"></i> Ver Avaliações
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+
+  <!-- Dots -->
+  <div class="hero-dots">
+    <div class="hero-dot active" data-slide="0"></div>
+    <div class="hero-dot" data-slide="1"></div>
+    <div class="hero-dot" data-slide="2"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     STATS BAR
+     ============================================================ -->
+<section class="stats-bar">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-number" data-target="15000" data-suffix="+">0</div>
+        <div class="stat-label">Voos Realizados</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-1">
+        <div class="stat-number" data-target="4.9" data-suffix="★" data-decimal="true">0</div>
+        <div class="stat-label">Nota no Google</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <div class="stat-number" data-target="100" data-suffix="%">0</div>
+        <div class="stat-label">Segurança</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <div class="stat-number" data-target="5" data-suffix="">0</div>
+        <div class="stat-label">Roteiros Exclusivos</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wave Divider -->
+  <div class="wave-divider" style="margin-top:3rem;">
+    <svg viewBox="0 0 1440 64" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,32 C360,64 1080,0 1440,32 L1440,64 L0,64 Z" fill="#0A0A0E"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============================================================
+     FLIGHTS SECTION
+     ============================================================ -->
+<section class="flights-section" id="voos">
+  <div class="container">
+    <div class="section-header dark reveal">
+      <div class="eyebrow"><i class="fa-solid fa-helicopter"></i> Experiências Exclusivas</div>
+      <h2>Nossos Principais <em style="font-style:italic;font-family:'Playfair Display',serif;color:var(--primary);">Voos</em></h2>
+      <p>Do expresso ao VIP, cada roteiro é uma janela única para o Rio de Janeiro mais deslumbrante que você já viu.</p>
+    </div>
+
+    <div class="flights-grid" id="flightsGrid">
+
+      <!-- Voo #Errejota -->
+      <div class="flight-card  reveal" data-category="rapido">
+        <div class="flight-card-img">
+          <img src="https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?w=600&q=80" alt="Voo #Errejota — VOE RJ" loading="lazy" />
+          <div class="flight-card-img-overlay"></div>
+          <span class="flight-card-badge badge-express">⚡ Entrada Perfeita</span>
+          <div class="flight-card-duration"><i class="fa-regular fa-clock"></i> 35 min</div>
+        </div>
+        <div class="flight-card-body">
+          <div>
+            <div class="flight-card-title">Voo #Errejota</div>
+            <div class="flight-card-subtitle">Extraordinário</div>
+          </div>
+          <p class="flight-card-desc">Perfeito para conhecer as principais maravilhas do Rio em um trajeto extraordinário pela cidade maravilhosa.</p>
+          <div class="flight-features">
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Orla de Copacabana</span>
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Praias Zona Sul</span>
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Maravilhas</span>
+          </div>
+          <div class="flight-rating">
+            <span class="flight-stars">★★★★</span>
+            <strong style="font-family:var(--font-mono);font-size:.8125rem;">4.9</strong>
+            <span class="flight-reviews">(1.240 avaliações)</span>
+          </div>
+          <div class="flight-pricing">
+            <div class="flight-price-old">De R$ 1.399</div>
+            <div class="flight-price-row">
+              <span class="flight-price-new">R$ 999</span>
+              <span class="flight-price-note">no PIX · por pessoa</span>
+            </div>
+          </div>
+          <div class="flight-card-cta">
+            <a href="flight-errejota.html" class="btn btn-primary w-full"><i class="fa-solid fa-helicopter"></i> Ver Detalhes</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Voo Rio 40 Graus -->
+      <div class="flight-card featured reveal" data-category="premium">
+        <div class="flight-card-img">
+          <img src="https://images.unsplash.com/photo-1544989164-31e7e08c1793?w=600&q=80" alt="Voo Rio 40 Graus — VOE RJ" loading="lazy" />
+          <div class="flight-card-img-overlay"></div>
+          <span class="flight-card-badge badge-classic">🏆 Mais Vendido</span>
+          <div class="flight-card-duration"><i class="fa-regular fa-clock"></i> 45 min</div>
+        </div>
+        <div class="flight-card-body">
+          <div>
+            <div class="flight-card-title">Voo Rio 40 Graus</div>
+            <div class="flight-card-subtitle">Voo Completo</div>
+          </div>
+          <p class="flight-card-desc">Conheça todas as maravilhas do Rio de Janeiro em um voo completo pelos principais pontos da cidade.</p>
+          <div class="flight-features">
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Cristo Redentor</span>
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Pão de Açúcar</span>
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Baía de Guanabara</span>
+          </div>
+          <div class="flight-rating">
+            <span class="flight-stars">★★★★</span>
+            <strong style="font-family:var(--font-mono);font-size:.8125rem;">4.9</strong>
+            <span class="flight-reviews">(3.870 avaliações)</span>
+          </div>
+          <div class="flight-pricing">
+            <div class="flight-price-old">De R$ 1.999</div>
+            <div class="flight-price-row">
+              <span class="flight-price-new">R$ 1.599</span>
+              <span class="flight-price-note">no PIX · por pessoa</span>
+            </div>
+          </div>
+          <div class="flight-card-cta">
+            <a href="flight-rio-40-graus.html" class="btn btn-primary w-full"><i class="fa-solid fa-helicopter"></i> Ver Detalhes</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Voo Doors OFF -->
+      <div class="flight-card  reveal" data-category="premium">
+        <div class="flight-card-img">
+          <img src="https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?w=600&q=80" alt="Voo Doors OFF — VOE RJ" loading="lazy" />
+          <div class="flight-card-img-overlay"></div>
+          <span class="flight-card-badge badge-doorsoff">📸 Aventura</span>
+          <div class="flight-card-duration"><i class="fa-regular fa-clock"></i> 35 min</div>
+        </div>
+        <div class="flight-card-body">
+          <div>
+            <div class="flight-card-title">Voo Doors OFF</div>
+            <div class="flight-card-subtitle">Adrenalina</div>
+          </div>
+          <p class="flight-card-desc">Voo repleto de emoção e adrenalina com helicóptero sem portas num passeio perfeito para quem quer fotografar a cidade maravilhosa de um angulo inesquecível com todo conforto e segurança.</p>
+          <div class="flight-features">
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Portas Removidas</span>
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Ideal para Fotos</span>
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Adrenalina Total</span>
+          </div>
+          <div class="flight-rating">
+            <span class="flight-stars">★★★★</span>
+            <strong style="font-family:var(--font-mono);font-size:.8125rem;">4.9</strong>
+            <span class="flight-reviews">(620 avaliações)</span>
+          </div>
+          <div class="flight-pricing">
+            <div class="flight-price-old">De R$ 1.799</div>
+            <div class="flight-price-row">
+              <span class="flight-price-new">R$ 1.399</span>
+              <span class="flight-price-note">no PIX · por pessoa</span>
+            </div>
+          </div>
+          <div class="flight-card-cta">
+            <a href="flight-doors-off.html" class="btn btn-primary w-full"><i class="fa-solid fa-helicopter"></i> Ver Detalhes</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Voo Cidade Maravilhosa -->
+      <div class="flight-card  reveal" data-category="premium">
+        <div class="flight-card-img">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80" alt="Voo Cidade Maravilhosa — VOE RJ" loading="lazy" />
+          <div class="flight-card-img-overlay"></div>
+          <span class="flight-card-badge badge-vip">👑 Experiência Completa</span>
+          <div class="flight-card-duration"><i class="fa-regular fa-clock"></i> 60 min</div>
+        </div>
+        <div class="flight-card-body">
+          <div>
+            <div class="flight-card-title">Voo Cidade Maravilhosa</div>
+            <div class="flight-card-subtitle">Melhor do Rio</div>
+          </div>
+          <p class="flight-card-desc">Passeio de Helicóptero perfeito para você conhecer tudo o que há de melhor na cidade maravilhosa.</p>
+          <div class="flight-features">
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Niterói + MAC</span>
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Prainha + Grumari</span>
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>60 min de voo</span>
+          </div>
+          <div class="flight-rating">
+            <span class="flight-stars">★★★★★</span>
+            <strong style="font-family:var(--font-mono);font-size:.8125rem;">5.0</strong>
+            <span class="flight-reviews">(410 avaliações)</span>
+          </div>
+          <div class="flight-pricing">
+            <div class="flight-price-old">De R$ 2.499</div>
+            <div class="flight-price-row">
+              <span class="flight-price-new">R$ 1.999</span>
+              <span class="flight-price-note">no PIX · por pessoa</span>
+            </div>
+          </div>
+          <div class="flight-card-cta">
+            <a href="flight-cidade-maravilhosa.html" class="btn btn-primary w-full"><i class="fa-solid fa-helicopter"></i> Ver Detalhes</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Voo Exclusivo VIP -->
+      <div class="flight-card featured reveal" data-category="premium">
+        <div class="flight-card-img">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Voo Exclusivo VIP — VOE RJ" loading="lazy" />
+          <div class="flight-card-img-overlay"></div>
+          <span class="flight-card-badge badge-romantic">❤️ Exclusivo</span>
+          <div class="flight-card-duration"><i class="fa-regular fa-clock"></i> 35 min</div>
+        </div>
+        <div class="flight-card-body">
+          <div>
+            <div class="flight-card-title">Voo Exclusivo VIP</div>
+            <div class="flight-card-subtitle">Para 2 pessoas</div>
+          </div>
+          <p class="flight-card-desc">Voo privativo para apenas 2 pessoas mais o piloto. Perfeito para você viver uma experiência inesquecível com privacidade.</p>
+          <div class="flight-features">
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Aeronave Privativa</span>
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Para Casais</span>
+            <span class="flight-feature-pill"><i class="fa-solid fa-check" style="color:var(--primary);font-size:.6rem;"></i>Privacidade Total</span>
+          </div>
+          <div class="flight-rating">
+            <span class="flight-stars">★★★★★</span>
+            <strong style="font-family:var(--font-mono);font-size:.8125rem;">5.0</strong>
+            <span class="flight-reviews">(184 avaliações)</span>
+          </div>
+          <div class="flight-pricing">
+            <div class="flight-price-old">De R$ 2.999</div>
+            <div class="flight-price-row">
+              <span class="flight-price-new">R$ 2.499</span>
+              <span class="flight-price-note">no PIX · por pessoa</span>
+            </div>
+          </div>
+          <div class="flight-card-cta">
+            <a href="flight-exclusivo-vip.html" class="btn btn-primary w-full"><i class="fa-solid fa-helicopter"></i> Ver Detalhes</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="flights-cta-row reveal">
+      <a href="flights.html" class="btn btn-outline" style="color:var(--dark);border-color:rgba(0,0,0,0.2);">
+        <i class="fa-solid fa-compass"></i> Ver Todos os Roteiros
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     VIDEO SECTION
+     ============================================================ -->
+<section class="video-section" id="experiencia">
+  <div class="video-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="section-header reveal">
+      <div class="eyebrow"><i class="fa-solid fa-play"></i> Assista ao Trailer</div>
+      <h2>Sinta a <em>Emoção</em></h2>
+      <p>Veja com seus próprios olhos o que é sobrevoar o Rio de Janeiro. Esta experiência vai muito além de qualquer imagem.</p>
+    </div>
+    <div class="video-wrapper reveal">
+      <div class="video-frame-decoration"></div>
+      <video autoplay loop muted playsinline controls poster="img1.jpeg">
+        <source src="video.mp4" type="video/mp4">
+        Seu navegador não suporta vídeo HTML5.
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     REVIEWS MARQUEE
+     ============================================================ -->
+<section class="reviews-section" id="avaliacoes">
+  <div class="container" style="margin-bottom:3rem;">
+    <div class="section-header reveal">
+      <div class="eyebrow"><i class="fa-solid fa-star"></i> 4.9 no Google</div>
+      <h2>O que dizem nossos <em>Passageiros</em></h2>
+      <p>Mais de 15.000 histórias voaram com a gente. Cada avaliação é um pedaço da emoção que ficou para sempre.</p>
+    </div>
+  </div>
+
+  <!-- Reviews Swiper -->
+  <div class="container" style="margin-top:2.5rem;padding-bottom:1rem;">
+    <div class="swiper reviews-swiper" id="reviewsSwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Experiência incrível! Fiz o Doors-Off e senti cada centímetro do vento. Uma loucura no bom sentido — foi o melhor dia da minha vida no Rio!"</p>
+            <div class="review-author"><span class="fi fi-br review-flag"></span> Carlos Oliveira</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Fizemos o VIP para nosso aniversário de casamento. O pôr do sol sobre a Baía de Guanabara foi de tirar o fôlego. Inesquecível para sempre."</p>
+            <div class="review-author"><span class="fi fi-br review-flag"></span> Mariana & Pedro</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Breathtaking experience from the very first second. Seeing Christ the Redeemer from above is something no photo can capture. Worth every penny!"</p>
+            <div class="review-author"><span class="fi fi-us review-flag"></span> Michael Thompson</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Dei de presente pro meu marido e ele ficou em lágrimas quando sobrevoamos Copacabana. A equipe foi super atenciosa do início ao fim. Recomendo!"</p>
+            <div class="review-author"><span class="fi fi-br review-flag"></span> Ana Beatriz Silva</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Best honeymoon activity we could have chosen! The sunset flight was magical — we'll be talking about this for the rest of our lives."</p>
+            <div class="review-author"><span class="fi fi-us review-flag"></span> Sarah & Tom</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Me senti herói de filme de ação. O Clássico é perfeito para quem quer ver o Cristo, o Pão de Açúcar e a Orla tudo de uma vez. Imperdível!"</p>
+            <div class="review-author"><span class="fi fi-br review-flag"></span> Ricardo Santos</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Tinha muito medo de altura mas fiz o Essencial e foi transformador. A equipe me deixou super tranquila e no ar esqueci totalmente o medo!"</p>
+            <div class="review-author"><span class="fi fi-br review-flag"></span> Juliana Mendes</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Magnifique! Vue imprenable sur Rio depuis le ciel. Le personnel était très professionnel et attentionné. Je recommande vivement!"</p>
+            <div class="review-author"><span class="fi fi-fr review-flag"></span> Sophie Laurent</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Voei no Romântico para pedir a namorada em casamento e ela disse SIM! O espumante, o pôr do sol, o Cristo — perfeito em todos os sentidos."</p>
+            <div class="review-author"><span class="fi fi-br review-flag"></span> Rafael & Camila</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Incredible service from start to finish. The pilots were professional and the views were beyond anything I imagined. A must-do in Rio!"</p>
+            <div class="review-author"><span class="fi fi-gb review-flag"></span> Emma Wright</div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination reviews-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQ
+     ============================================================ -->
+<section class="faq-section" id="duvidas">
+  <div class="container">
+    <div class="section-header dark reveal">
+      <div class="eyebrow"><i class="fa-solid fa-circle-question"></i> Perguntas Frequentes</div>
+      <h2>Dúvidas <em style="font-style:italic;font-family:'Playfair Display',serif;color:var(--dark);">Frequentes</em></h2>
+      <p>Tudo o que você precisa saber antes de alçar voo sobre o Rio.</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <div class="faq-question">
+          <div class="faq-icon-wrap"><i class="fa-solid fa-baby"></i></div>
+          <span class="faq-question-text">Qual é a idade mínima para voar de helicóptero?</span>
+          <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Crianças a partir de <strong>2 anos de idade</strong> podem embarcar acompanhadas dos pais ou responsáveis. Bebês de colo não são permitidos por questões de segurança. Crianças menores de 12 anos <strong>não pagam assento</strong> — desde que possam ser acomodadas no colo de um adulto. Acima de 12 anos, paga-se o valor integral do roteiro.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal reveal-delay-1">
+        <div class="faq-question">
+          <div class="faq-icon-wrap"><i class="fa-solid fa-weight-scale"></i></div>
+          <span class="faq-question-text">Existe limite de peso nos helicópteros?</span>
+          <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Sim. Por questões de segurança operacional e distribuição de peso da aeronave, o limite é de <strong>110 kg a 130 kg por assento</strong>, dependendo do modelo do helicóptero e da configuração do roteiro escolhido. Passageiros acima desse limite precisam adquirir dois assentos. Recomendamos informar o peso de todos os participantes no momento da reserva para garantir o melhor planejamento.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal reveal-delay-2">
+        <div class="faq-question">
+          <div class="faq-icon-wrap"><i class="fa-solid fa-cloud-sun-rain"></i></div>
+          <span class="faq-question-text">O que acontece em caso de mau tempo?</span>
+          <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            A segurança dos nossos passageiros é sempre a prioridade número 1. Em caso de condições meteorológicas desfavoráveis (chuva forte, neblina ou ventos acima do permitido), oferecemos <strong>remarcação gratuita</strong> para qualquer data disponível ou <strong>reembolso integral</strong>. Nossa equipe entra em contato com antecedência de pelo menos 2 horas para informar qualquer alteração de voo.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal reveal-delay-3">
+        <div class="faq-question">
+          <div class="faq-icon-wrap"><i class="fa-solid fa-camera"></i></div>
+          <span class="faq-question-text">Posso levar câmeras e celulares durante o voo?</span>
+          <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Sim! Câmeras, celulares e GoPros são <strong>totalmente permitidos</strong> nos voos com portas. Para o <strong>Voo Doors-Off</strong>, é <strong>obrigatório</strong> utilizar alça ou pulseira de segurança em todos os equipamentos — por questões de segurança e responsabilidade civil. Não é permitido usar bastão de selfie sem alça de segurança no Doors-Off. Lentes e acessórios soltos também não são permitidos.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal reveal-delay-4">
+        <div class="faq-question">
+          <div class="faq-icon-wrap"><i class="fa-solid fa-map-location-dot"></i></div>
+          <span class="faq-question-text">Onde fica o heliponto e como chegar?</span>
+          <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Estamos localizados no <strong>Heliponto Recreio — Av. das Américas, 13.750, Recreio dos Bandeirantes, Rio de Janeiro — RJ</strong>. O local tem <strong>estacionamento gratuito</strong>. Também há acesso por transporte público (BRT e ônibus). Uber e táxi têm fácil acesso. Recomendamos chegar com <strong>20 minutos de antecedência</strong> para o briefing de segurança e preenchimento dos documentos.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     MAP SECTION
+     ============================================================ -->
+<section id="localizacao">
+  <div class="map-layout">
+    <div class="map-wrapper">
+      <iframe
+        title="Localização VOE RJ — Heliponto Recreio"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3676.0629396936766!2d-43.47!3d-23.0177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDAxJzAzLjciUyA0M8KwMjgnMTIuMCJX!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <div class="map-card reveal">
+      <div class="map-card-header">
+        <div class="map-card-icon"><i class="fa-solid fa-helicopter"></i></div>
+        <div>
+          <div class="map-card-title">VOE RJ — Heliponto</div>
+          <div class="map-card-subtitle">Recreio dos Bandeirantes</div>
+        </div>
+      </div>
+      <div class="map-info-row">
+        <i class="fa-solid fa-location-dot"></i>
+        <span>Av. das Américas, 13.750 — Recreio, Rio de Janeiro - RJ</span>
+      </div>
+      <div class="map-info-row">
+        <i class="fa-regular fa-clock"></i>
+        <span>Segunda a Domingo — 07h às 18h</span>
+      </div>
+      <div class="map-info-row">
+        <i class="fa-solid fa-square-parking"></i>
+        <span>Estacionamento gratuito no local</span>
+      </div>
+      <div class="map-info-row">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>+55 (21) 99999-9999</span>
+      </div>
+      <a href="https://maps.google.com/?q=Av.+das+Am%C3%A9ricas,+13750,+Recreio+dos+Bandeirantes,+Rio+de+Janeiro" target="_blank" rel="noopener" class="btn btn-primary w-full">
+        <i class="fa-solid fa-diamond-turn-right"></i> Como Chegar
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     BLOG SECTION
+     ============================================================ -->
+<section class="blog-section" id="blog">
+  <div class="container">
+    <div class="blog-header-row">
+      <div>
+        <div class="section-header" style="text-align:left;margin-bottom:0;">
+          <div class="eyebrow"><i class="fa-solid fa-newspaper"></i> Dicas & Informações</div>
+          <h2 style="margin-bottom:0.25rem;">Blog <em>VOE RJ</em></h2>
+        </div>
+      </div>
+      <div class="blog-nav">
+        <button class="blog-nav-btn" id="blogPrev"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="blog-nav-btn" id="blogNext"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+
+    <div class="swiper blog-swiper" id="blogSwiper">
+      <div class="swiper-wrapper" id="blogSwiperWrapper">
+        <!-- Blog cards rendered by JS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo.webp" alt="VOE RJ" class="footer-logo" />
+        <p class="footer-tagline">A experiência de sobrevoar o Rio de Janeiro de helicóptero que vai ficar para sempre na sua memória.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+          <a href="https://wa.me/5521999999999" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Roteiros</div>
+        <div class="footer-links">
+<a href="flight-errejota.html" class="footer-link">Voo #Errejota — 35 min</a>
+          <a href="flight-rio-40-graus.html" class="footer-link">Voo Rio 40 Graus — 45 min</a>
+          <a href="flight-doors-off.html" class="footer-link">Voo Doors OFF — 35 min</a>
+          <a href="flight-cidade-maravilhosa.html" class="footer-link">Voo Cidade Maravilhosa — 60 min</a>
+          <a href="flight-exclusivo-vip.html" class="footer-link">Voo Exclusivo VIP</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Navegação</div>
+        <div class="footer-links">
+          <a href="index.html" class="footer-link">Início</a>
+          <a href="flights.html" class="footer-link">Todos os Voos</a>
+          <a href="#experiencia" class="footer-link">Experiência</a>
+          <a href="#avaliacoes" class="footer-link">Avaliações</a>
+          <a href="#duvidas" class="footer-link">Dúvidas</a>
+          <a href="#localizacao" class="footer-link">Localização</a>
+          <a href="https://wa.me/5521999999999" target="_blank" class="footer-link">
+            <i class="fa-brands fa-whatsapp" style="color:#25D366;"></i> Fale Conosco
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 VOE RJ. Todos os direitos reservados. ANAC certificado.</p>
+      <div class="footer-status">
+        <div class="status-dot"></div>
+        <span class="font-mono">SISTEMA_ONLINE · HELIPORTO_RECREIO · 07:00–18:00</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     WHATSAPP FLOAT
+     ============================================================ -->
+<a href="https://wa.me/5521999999999" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Fale conosco pelo WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- ============================================================
+     SCRIPTS
+     ============================================================ -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" defer></script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
